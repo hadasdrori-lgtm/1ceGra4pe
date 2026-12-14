@@ -265,11 +265,6 @@ namespace Tester
             //{
             //    Console.WriteLine(a.Name);
 
-            //}
-
-            //-----------------------------------------------------------------------
-
-            // Create all DB objects and lists
 
             //PersonTblDB personDB = new();
             //PersonTblList persons = personDB.SelectAll();
@@ -291,122 +286,97 @@ namespace Tester
 
             //AdminTblDB adminDB = new();
             //AdminTblList admins = adminDB.SelectAll();
-
-
-            // ==========================================
-            // PERSON
-            // ==========================================
-
-            ////INSERT
             //PersonTbl personInsert = new PersonTbl()
             //{
-            //   Name = "JugHead",
-            //   Email = "jughead@gmail.com",
-            //   Passw = "2121212"
+            //    Name = "JugHead",
+            //    Email = "jughead@gmail.com",
+            //    Passw = "2121212"
             //};
+
             //personDB.Insert(personInsert);
             //Console.WriteLine($"{personDB.SaveChanges()} rows were inserted");
 
-            ////UPDATE
+
             //PersonTblList personsAfterInsert = personDB.SelectAll();
-            //PersonTbl personUpdate = personsAfterInsert.First(p => p.Id == 2);
+            //PersonTbl personUpdate = personsAfterInsert.First(p => p.Id == 18);
             //personUpdate.Name = "JugHead_UPDATED";
             //personDB.Update(personUpdate);
             //Console.WriteLine($"{personDB.SaveChanges()} rows were updated");
 
-            ////DELETE
+
             //PersonTblList personsBeforeDelete = personDB.SelectAll();
-            //PersonTbl personDelete = personsBeforeDelete.First(p => p.Id == 2);
+            //PersonTbl personDelete = personsBeforeDelete.First(p => p.Id == 10);
             //personDB.Delete(personDelete);
             //Console.WriteLine($"{personDB.SaveChanges()} rows were deleted");
 
 
-            // ==========================================
-            // GENRE
-            // ==========================================
 
-            // //INSERT
+
             //GenreTbl genreInsert = new GenreTbl()
             //{
             //    Genre = "mizrachit"
             //};
-            // genreDB.Insert(genreInsert);
-            // Console.WriteLine($"{genreDB.SaveChanges()} rows were inserted");
+            //genreDB.Insert(genreInsert);
+            //Console.WriteLine($"{genreDB.SaveChanges()} rows were inserted");
 
-            // //UPDATE
+
             //GenreTblList genresAfterInsert = genreDB.SelectAll();
-            // GenreTbl genreUpdate = genresAfterInsert.First(g => g.Id == 1);
-            // genreUpdate.Genre = "mizrachit_UPDATED";
-            // genreDB.Update(genreUpdate);
-            // Console.WriteLine($"{genreDB.SaveChanges()} rows were updated");
+            //GenreTbl genreUpdate = genresAfterInsert.First(g => g.Id == 24);
+            //genreUpdate.Genre = "mizrachit_UPDATED";
+            //genreDB.Update(genreUpdate);
+            //Console.WriteLine($"{genreDB.SaveChanges()} rows were updated");
 
-            //// DELETE
             //GenreTblList genresBeforeDelete = genreDB.SelectAll();
-            // GenreTbl genreDelete = genresBeforeDelete.First(g => g.Id == 1);
-            // genreDB.Delete(genreDelete);
-            // Console.WriteLine($"{genreDB.SaveChanges()} rows were deleted");
+            //GenreTbl genreDelete = genresBeforeDelete.First(g => g.Id == 25);
+            //genreDB.Delete(genreDelete);
+            //Console.WriteLine($"{genreDB.SaveChanges()} rows were deleted");
 
 
-            // ==========================================
-            // CHORD EVENT
-            // ==========================================
 
-            //INSERT
             //ChordEventTbl chordInsert = new ChordEventTbl()
             //{
             //    Songid = songs[0],
             //    Chord = "G",
             //    Timeseconds = 12
             //};
-            // chordDB.Insert(chordInsert);
-            // Console.WriteLine($"{chordDB.SaveChanges()} rows were inserted");
+            //chordDB.Insert(chordInsert);
+            //Console.WriteLine($"{chordDB.SaveChanges()} rows were inserted");
 
-            // //UPDATE
+
             //ChordEventTblList chordsAfterInsert = chordDB.SelectAll();
-            // ChordEventTbl chordUpdate = chordsAfterInsert.First(c => c.Id == 2);
-            // chordUpdate.Chord = "G7";
-            // chordDB.Update(chordUpdate);
-            // Console.WriteLine($"{chordDB.SaveChanges()} rows were updated");
+            //ChordEventTbl chordUpdate = chordsAfterInsert.First(c => c.Id == 16);
+            //chordUpdate.Chord = "G7";
+            //chordDB.Update(chordUpdate);
+            //Console.WriteLine($"{chordDB.SaveChanges()} rows were updated");
 
-            // //DELETE
+
             //ChordEventTblList chordsBeforeDelete = chordDB.SelectAll();
-            // ChordEventTbl chordDelete = chordsBeforeDelete.First(c => c.Id == 2);
-            // chordDB.Delete(chordDelete);
-            // Console.WriteLine($"{chordDB.SaveChanges()} rows were deleted");
+            //ChordEventTbl chordDelete = chordsBeforeDelete.First(c => c.Id == 17);
+            //chordDB.Delete(chordDelete);
+            //Console.WriteLine($"{chordDB.SaveChanges()} rows were deleted");
 
 
-            // ==========================================
-            // ARTIST
-            // ==========================================
 
-            // // INSERT
-            // ArtistTbl artistInsert = new ArtistTbl()
-            // {
-            //     Artistname = "The Weeknd",
-            //     Genre = genres[0]
-            // };
-            // artistDB.Insert(artistInsert);
-            // Console.WriteLine($"{artistDB.SaveChanges()} rows were inserted");
+            //ArtistTbl artistInsert = new ArtistTbl()
+            //{
+            //    Artistname = "The Weeknd",
+            //    Genre = genres[0]
+            //};
+            //artistDB.Insert(artistInsert);
+            //Console.WriteLine($"{artistDB.SaveChanges()} rows were inserted");
 
-            // //UPDATE
+
             //ArtistTblList artistsAfterInsert = artistDB.SelectAll();
-            // ArtistTbl artistUpdate = artistsAfterInsert.First(a => a.Id == 1);
-            // artistUpdate.Artistname = "The Weeknd UPDATED";
-            // artistDB.Update(artistUpdate);
-            // Console.WriteLine($"{artistDB.SaveChanges()} rows were updated");
+            //ArtistTbl artistUpdate = artistsAfterInsert.First(a => a.Id == 22);
+            //artistUpdate.Artistname = "The Weeknd UPDATED";
+            //artistDB.Update(artistUpdate);
+            //Console.WriteLine($"{artistDB.SaveChanges()} rows were updated");
 
-            //// DELETE
             //ArtistTblList artistsBeforeDelete = artistDB.SelectAll();
-            // ArtistTbl artistDelete = artistsBeforeDelete.First(a => a.Id == 1);
-            // artistDB.Delete(artistDelete);
-            // Console.WriteLine($"{artistDB.SaveChanges()} rows were deleted");
+            //ArtistTbl artistDelete = artistsBeforeDelete.First(a => a.Id == 23);
+            //artistDB.Delete(artistDelete);
+            //Console.WriteLine($"{artistDB.SaveChanges()} rows were deleted");
 
-
-            // ==========================================
-            // SONG
-            // ==========================================
-
-            // INSERT
             //SongTbl songInsert = new SongTbl()
             //{
             //    Title = "Blinding Lights",
@@ -418,28 +388,23 @@ namespace Tester
             //    Dateadded = new DateTime(2026, 10, 30),
             //    Genre = genres[0]
             //};
-            // songDB.Insert(songInsert);
-            // Console.WriteLine($"{songDB.SaveChanges()} rows were inserted");
+            //songDB.Insert(songInsert);
+            //Console.WriteLine($"{songDB.SaveChanges()} rows were inserted");
 
-            // //UPDATE
             //SongTblList songsAfterInsert = songDB.SelectAll();
-            // SongTbl songUpdate = songsAfterInsert.First(s => s.Id == 2);
-            // songUpdate.Title = "Blinding Lights UPDATED";
-            // songDB.Update(songUpdate);
-            // Console.WriteLine($"{songDB.SaveChanges()} rows were updated");
+            //SongTbl songUpdate = songsAfterInsert.First(s => s.Id == 28);
+            //songUpdate.Title = "Blinding Lights UPDATED";
+            //songDB.Update(songUpdate);
+            //Console.WriteLine($"{songDB.SaveChanges()} rows were updated");
 
-            //// DELETE
+
             //SongTblList songsBeforeDelete = songDB.SelectAll();
-            // SongTbl songDelete = songsBeforeDelete.First(s => s.Id == 2);
-            // songDB.Delete(songDelete);
-            // Console.WriteLine($"{songDB.SaveChanges()} rows were deleted");
+            //SongTbl songDelete = songsBeforeDelete.First(s => s.Id == 29);
+            //songDB.Delete(songDelete);
+            //Console.WriteLine($"{songDB.SaveChanges()} rows were deleted");
 
 
-            // ==========================================
-            // SONG LINE
-            // ==========================================
 
-            //INSERT
             //SongLineTbl songLineInsert = new SongLineTbl()
             //{
             //    Songid = songs[0],
@@ -447,33 +412,87 @@ namespace Tester
             //    Lyrics = "I'm blinded by the lights",
             //    Starttime = 12
             //};
-            // songLineDB.Insert(songLineInsert);
-            // Console.WriteLine($"{songLineDB.SaveChanges()} rows were inserted");
+            //songLineDB.Insert(songLineInsert);
+            //Console.WriteLine($"{songLineDB.SaveChanges()} rows were inserted");
 
-            //// UPDATE
             //SongLineTblList songLinesAfterInsert = songLineDB.SelectAll();
-            // SongLineTbl songLineUpdate = songLinesAfterInsert.First(s => s.Id == 1);
-            // songLineUpdate.Lyrics = "I'm blinded by the lights UPDATED";
-            // songLineDB.Update(songLineUpdate);
-            // Console.WriteLine($"{songLineDB.SaveChanges()} rows were updated");
+            //SongLineTbl songLineUpdate = songLinesAfterInsert.First(s => s.Id == 17);
+            //songLineUpdate.Lyrics = "I'm blinded by the lights UPDATED";
+            //songLineDB.Update(songLineUpdate);
+            //Console.WriteLine($"{songLineDB.SaveChanges()} rows were updated");
 
-            // //DELETE
+
             //SongLineTblList songLinesBeforeDelete = songLineDB.SelectAll();
-            // SongLineTbl songLineDelete = songLinesBeforeDelete.First(s => s.Id == 1);
-            // songLineDB.Delete(songLineDelete);
-            // Console.WriteLine($"{songLineDB.SaveChanges()} rows were deleted");
+            //SongLineTbl songLineDelete = songLinesBeforeDelete.First(s => s.Id ==18);
+            //songLineDB.Delete(songLineDelete);
+            //Console.WriteLine($"{songLineDB.SaveChanges()} rows were deleted");
 
 
-            // ==========================================
-            // ADMIN - SHOW ONLY
-            // ==========================================
 
             //foreach (AdminTbl admin in admins)
             //{
             //    Console.WriteLine(admin.Name);
             //}
-            
+
+            //            AdminTblDB adb = new(); //// SELECT, UPDATE, INSERT AND DELETE
+
+            //            // SELECT
+            //            AdminTblList adminTbls = adb.SelectAll();
+
+            //            foreach (AdminTbl a in adminTbls)
+            //            {
+            //                Console.WriteLine(a.Name);
+            //            }
+
+
+            //            // UPDATE
+            //            AdminTbl adminToUpdate = adminTbls[0];
+            //            adminToUpdate.Name = "UpdatedAdmin";
+
+            //            adb.Update(adminToUpdate);
+
+            //            int x = adb.SaveChanges();
+            //            Console.WriteLine($"{x} rows were updated");
+
+
+            //            // INSERT
+            //            AdminTblDB aedb = new();
+
+            //            AdminTbl myAdmin = new AdminTbl()
+            //            {
+            //                Name = "AdminTest",
+            //                Email = "admin@test.com",
+            //                Passw = "123456"
+            //            };
+
+            //            aedb.Insert(myAdmin);
+
+            //            int y = aedb.SaveChanges();
+            //            Console.WriteLine($"{y} rows inserted");
+
+
+            //            // DELETE
+            //            AdminTblDB ddb = new();
+            //            AdminTblList adminList = ddb.SelectAll();
+
+            //            AdminTbl adminToDelete = adminList
+            //                .FirstOrDefault(a => a.Email == "admin@test.com");
+
+            //            if (adminToDelete != null)
+            //            {
+            //                ddb.Delete(adminToDelete);
+
+            //                int z = ddb.SaveChanges();
+
+            //                Console.WriteLine($"{z} rows were deleted");
+            //            }
+            //            else
+            //            {
+            //                Console.WriteLine("Admin not found");
+            //            }
+
 
         }
     }
 }
+

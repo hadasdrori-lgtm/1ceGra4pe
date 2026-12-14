@@ -54,7 +54,7 @@ namespace Service
             return (await client.PutAsJsonAsync<ArtistTbl>(
                 uri + "/api/selectapi/UpdateAnArtist", a)).IsSuccessStatusCode ? 1 : 0;
         }
-
+         
         public async Task<int> InsertAnArtist(ArtistTbl a)
         {
             return (await client.PostAsJsonAsync<ArtistTbl>(
@@ -156,12 +156,31 @@ namespace Service
             return (await client.PostAsJsonAsync<ChordEventTbl>(
                 uri + "/api/selectapi/InsertAChordEvent", c)).IsSuccessStatusCode ? 1 : 0;
         }
+     
+
+        public async Task<int> DeleteAnAdmin(int id)
+        {
+            return (await client.DeleteAsync(
+                uri + "/api/selectapi/DeleteAnAdmin/" + id)).IsSuccessStatusCode ? 1 : 0;
+        }
+
+        public async Task<int> UpdateAnAdmin(AdminTbl a)
+        {
+            return (await client.PutAsJsonAsync<AdminTbl>(
+                uri + "/api/selectapi/UpdateAnAdmin", a)).IsSuccessStatusCode ? 1 : 0;
+        }
+
+        public async Task<int> InsertAnAdmin(AdminTbl a)
+        {
+            return (await client.PostAsJsonAsync<AdminTbl>(
+                uri + "/api/selectapi/InsertAnAdmin", a)).IsSuccessStatusCode ? 1 : 0;
+        }
+
         public async Task<AdminTblList> GetAllAdmins()
         {
             return await client.GetFromJsonAsync<AdminTblList>(
                 uri + "/api/selectapi/SelectAllAdmins");
         }
-
 
 
 

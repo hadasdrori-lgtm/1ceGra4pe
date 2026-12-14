@@ -67,6 +67,15 @@ namespace _1cegr4apeAPI.Controllers
         //----------------------------------------------
        
         [HttpPost]
+
+        public int InsertAnAdmin(AdminTbl admin)
+        {
+            AdminTblDB db = new AdminTblDB();
+            db.Insert(admin);
+            int x = db.SaveChanges();
+            return x;
+        }
+        [HttpPost]
         public int InsertAnArtist(ArtistTbl artist)
         {
             ArtistTblDB db = new ArtistTblDB();
@@ -120,6 +129,19 @@ namespace _1cegr4apeAPI.Controllers
             return x;
         }
         //-------------------------------------------
+        [HttpDelete("{id}")]
+        public int DeleteAnAdmin(int id)
+        {
+            AdminTblDB db = new AdminTblDB();
+            AdminTbl admin = AdminTblDB.SelectById(id);
+
+            if (admin == null)
+                return 0;
+
+            db.Delete(admin);
+            int x = db.SaveChanges();
+            return x;
+        }
         [HttpDelete]
         public int DeleteAnArtist(ArtistTbl artist)
         {
@@ -180,6 +202,14 @@ namespace _1cegr4apeAPI.Controllers
         {
             ArtistTblDB db = new ArtistTblDB();
             db.Update(artist);
+            int x = db.SaveChanges();
+            return x;
+        }
+        [HttpPut]
+        public int UpdateAnAdmin(AdminTbl admin)
+        {
+            AdminTblDB db = new AdminTblDB();
+            db.Update(admin);
             int x = db.SaveChanges();
             return x;
         }
